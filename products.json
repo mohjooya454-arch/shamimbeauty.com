@@ -1,0 +1,146 @@
+{
+  "store": {
+    "name": "Shamim Beauty",
+    "tagline": "زیبایی اصیل، از شمیم"
+  },
+  "categories": [
+    { "id": "makeup", "title": "آرایشی" },
+    { "id": "skincare", "title": "مراقبت از پوست" },
+    { "id": "haircare", "title": "مراقبت از مو" },
+    { "id": "fragrance", "title": "عطر" }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "name": "ژل کرم اسکار لاتینا",
+      "category": "skincare",
+      "price": 803250,
+      "oldPrice": 877500,
+      "image": "https://via.placeholder.com/400x400?text=Latinа+Scar+Gel",
+      "badge": "پرفروش",
+      "rating": 4.6,
+      "stock": true
+    },
+    {
+      "id": "p2",
+      "name": "کرم ضد جوش اوری فاب حاوی اسید ترانکسیک",
+      "category": "skincare",
+      "price": 796500,
+      "oldPrice": 877500,
+      "image": "https://via.placeholder.com/400x400?text=Orifab",
+      "badge": null,
+      "rating": 4.4,
+      "stock": true
+    },
+    {
+      "id": "p3",
+      "name": "ژل ضد جوش ببوتری حجم ۳۰ میلی‌لیتر مناسب پوست چرب",
+      "category": "skincare",
+      "price": 672300,
+      "oldPrice": 776250,
+      "image": "https://via.placeholder.com/400x400?text=Beauty+Acne+Gel",
+      "badge": "جدید",
+      "rating": 4.5,
+      "stock": true
+    },
+    {
+      "id": "p4",
+      "name": "اسپری ضدجوش بدن سیارزامبیکو",
+      "category": "skincare",
+      "price": 567000,
+      "oldPrice": 672300,
+      "image": "https://via.placeholder.com/400x400?text=Body+Spray",
+      "badge": null,
+      "rating": 4.2,
+      "stock": true
+    },
+    {
+      "id": "p5",
+      "name": "سرم چای سبز پریلیس (بدون جعبه)",
+      "category": "skincare",
+      "price": 472500,
+      "oldPrice": 533250,
+      "image": "https://via.placeholder.com/400x400?text=Green+Tea+Serum",
+      "badge": null,
+      "rating": 4.7,
+      "stock": true
+    },
+    {
+      "id": "p6",
+      "name": "کرم ضد جوش سادو مدل سالیسیلیک اسید و چای سبز وزن ۵۰ گرم",
+      "category": "skincare",
+      "price": 452250,
+      "oldPrice": 537300,
+      "image": "https://via.placeholder.com/400x400?text=Sadoo+Cream",
+      "badge": null,
+      "rating": 4.3,
+      "stock": true
+    },
+    {
+      "id": "p7",
+      "name": "کرم ترمیم کننده و ضدجوش سالیسیلیک اسید سادو",
+      "category": "skincare",
+      "price": 402300,
+      "oldPrice": 573750,
+      "image": "https://via.placeholder.com/400x400?text=Repair+Cream",
+      "badge": "ویژه",
+      "rating": 4.5,
+      "stock": true
+    },
+    {
+      "id": "p8",
+      "name": "سرم ۴ کاره سنتلا ضدجوش سادو",
+      "category": "skincare",
+      "price": 371250,
+      "oldPrice": 438750,
+      "image": "https://via.placeholder.com/400x400?text=Centella+Serum",
+      "badge": null,
+      "rating": 4.6,
+      "stock": true
+    },
+    {
+      "id": "p9",
+      "name": "کرم ضد جوش چای سبز پریلیس (بدون جعبه)",
+      "category": "skincare",
+      "price": 371250,
+      "oldPrice": 438750,
+      "image": "https://via.placeholder.com/400x400?text=Green+Tea+Cream",
+      "badge": null,
+      "rating": 4.4,
+      "stock": true
+    },
+    {
+      "id": "p10",
+      "name": "سرم ضد جوش ابریشمی بیواکوا",
+      "category": "skincare",
+      "price": 267300,
+      "oldPrice": 330750,
+      "image": "https://via.placeholder.com/400x400?text=Bioaqua+Serum",
+      "badge": "پرفروش",
+      "rating": 4.8,
+      "stock": true
+    },
+    {
+      "id": "p11",
+      "name": "ژل ضد جوش و ترمیم کننده درخت چای لایکو",
+      "category": "skincare",
+      "price": 228150,
+      "oldPrice": 330750,
+      "image": "https://via.placeholder.com/400x400?text=Laikou+Gel",
+      "badge": null,
+      "rating": 4.3,
+      "stock": true
+    },
+    {
+      "id": "p12",
+      "name": "سرم ضد آکنه و جای جوش درخت چای فنی",
+      "category": "skincare",
+      "price": 228150,
+      "oldPrice": 337500,
+      "image": "https://via.placeholder.com/400x400?text=Tea+Tree+Serum",
+      "badge": "جدید",
+      "rating": 4.5,
+      "stock": true
+    }
+  ]
+}

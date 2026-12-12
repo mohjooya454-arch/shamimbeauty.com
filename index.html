@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shamim Beauty | زیبایی اصیل</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">Shamim<span>Beauty</span></a>
+
+      <nav class="nav">
+        <a href="#products">محصولات</a>
+        <a href="#categories">دسته‌بندی‌ها</a>
+        <a href="#about">درباره ما</a>
+        <a href="#contact">تماس</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="searchToggle" aria-label="جستجو">🔍</button>
+        <button class="icon-btn cart-btn" id="cartToggle" aria-label="سبد خرید">
+          🛒 <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- search bar -->
+    <div class="search-bar" id="searchBar">
+      <div class="container">
+        <input type="text" id="searchInput" placeholder="جستجوی محصول..." />
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1>زیبایی اصیل،<br />از <span>شمیم</span></h1>
+        <p>مجموعه‌ای منتخب از بهترین محصولات آرایشی و مراقبت از پوست، با ضمانت اصالت.</p>
+        <a href="#products" class="btn btn-primary">مشاهده محصولات</a>
+      </div>
+      <div class="hero-image">
+        <div class="hero-blob"></div>
+        <img src="https://via.placeholder.com/500x500?text=Shamim+Beauty" alt="Shamim Beauty" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Categories ===== -->
+  <section class="categories" id="categories">
+    <div class="container">
+      <h2 class="section-title">دسته‌بندی‌ها</h2>
+      <div class="category-grid" id="categoryGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== Products ===== -->
+  <section class="products" id="products">
+    <div class="container">
+      <div class="products-header">
+        <h2 class="section-title">محصولات</h2>
+        <div class="filters" id="filters"></div>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+      <p class="empty" id="emptyState" style="display:none;">محصولی یافت نشد.</p>
+    </div>
+  </section>
+
+  <!-- ===== About ===== -->
+  <section class="about" id="about">
+    <div class="container about-inner">
+      <h2 class="section-title">درباره شمیم بیوتی</h2>
+      <p>ما در شمیم بیوتی باور داریم زیبایی واقعی از اعتماد به نفس می‌آید. به همین دلیل محصولاتی را انتخاب می‌کنیم که هم اصیل باشند و هم به پوست شما احترام بگذارند.</p>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer" id="contact">
+    <div class="container footer-inner">
+      <div>
+        <a href="#" class="logo">Shamim<span>Beauty</span></a>
+        <p>زیبایی اصیل، از شمیم</p>
+      </div>
+      <div>
+        <h4>ارتباط با ما</h4>
+        <p>📞 ۰۲۱-۱۲۳۴۵۶۷۸</p>
+        <p>✉️ info@shamimbeauty.com</p>
+      </div>
+      <div>
+        <h4>شبکه‌های اجتماعی</h4>
+        <p>اینستاگرام | تلگرام | واتساپ</p>
+      </div>
+    </div>
+    <div class="copyright">© ۲۰۲۴ Shamim Beauty — تمامی حقوق محفوظ است.</div>
+  </footer>
+
+  <!-- ===== Cart Drawer ===== -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3>سبد خرید</h3>
+      <button id="cartClose">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="cart-total">جمع کل: <strong id="cartTotal">۰</strong> تومان</div>
+      <button class="btn btn-primary full">ادامه خرید</button>
+    </div>
+  </aside>
+
+  <!-- ===== Toast ===== -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
