@@ -141,6 +141,50 @@
       "badge": "جدید",
       "rating": 4.5,
       "stock": true
+    },
+    {
+      "id": "p13",
+      "name": "کرم ضد لک بیت‌روی",
+      "category": "skincare",
+      "price": 789750,
+      "oldPrice": 855900,
+      "image": "https://via.placeholder.com/400x400?text=Bitroy+Cream",
+      "badge": null,
+      "rating": 4.6,
+      "stock": true
+    },
+    {
+      "id": "p14",
+      "name": "کرم روشن کننده پوست اوری فاب مدل اوری لایت حجم ۵۰ میلی لیتر",
+      "category": "skincare",
+      "price": 472500,
+      "oldPrice": 621000,
+      "image": "https://via.placeholder.com/400x400?text=Orifab+Light",
+      "badge": "پرفروش",
+      "rating": 4.7,
+      "stock": true
+    },
+    {
+      "id": "p15",
+      "name": "کرم روشن کننده نقاط حساس بیواکوا",
+      "category": "skincare",
+      "price": 398250,
+      "oldPrice": 438750,
+      "image": "https://via.placeholder.com/400x400?text=Bioaqua+Light",
+      "badge": null,
+      "rating": 4.4,
+      "stock": true
+    },
+    {
+      "id": "p16",
+      "name": "اسپری سفید کننده بیواکوا spray",
+      "category": "skincare",
+      "price": 371250,
+      "oldPrice": 452250,
+      "image": "https://via.placeholder.com/400x400?text=Bioaqua+Spray",
+      "badge": "جدید",
+      "rating": 4.5,
+      "stock": true
     }
   ]
 }
