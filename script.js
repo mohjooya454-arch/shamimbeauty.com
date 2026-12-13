@@ -107,7 +107,7 @@ function renderProducts() {
       <div class="product-card">
         <div class="product-image">
           ${p.badge ? `<span class="badge ${badgeClass}">${p.badge}</span>` : ''}
-          <img src="${p.image}" alt="${p.name}" loading="lazy" />
+          <img src="${p.image}" alt="${p.name}" loading="lazy" onerror="this.onerror=null; this.src='https://via.placeholder.com/400x400?text=No+Image';" />
         </div>
         <div class="product-body">
           <h3 class="product-name">${p.name}</h3>
